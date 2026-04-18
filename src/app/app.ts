@@ -1,12 +1,14 @@
-import { Component, signal } from '@angular/core';
-import { RouterOutlet } from '@angular/router';
-
+import { Component } from '@angular/core';
+import { SalutationComponent } from './salutation/salutation'; // ← Nouveau 
+import { ProfilComponent } from './profil/profil';
 @Component({
   selector: 'app-root',
-  imports: [RouterOutlet],
+  imports: [ SalutationComponent , ProfilComponent],
   templateUrl: './app.html',
   styleUrl: './app.css'
 })
-export class App {
-  protected readonly title = signal('firstt-app');
+export class AppComponent {
+  prenom : string = "Ikram";
+  noteMax : number = 20;
+  estEtudiant : boolean =true;
 }
